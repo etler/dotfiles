@@ -1,0 +1,13 @@
+local/
+*.local*
+ignore/
+*.ignore*
+# Editors
+.vscode/
+.idea/
+*.swp
+# OSX
+.DS_Store
+# Windows
+Thumbs.db
+Desktop.ini

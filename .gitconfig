@@ -1,0 +1,142 @@
+
+[user]
+	name = Tim Etler
+	email = tmetler@gmail.com
+
+[init]
+	defaultBranch = main
+
+[core]
+	excludesfile = ~/.gitignore
+	editor = vim
+	pager = less
+
+[alias]
+  lg = log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+  ls = log --pretty=format:"%C(red)%h\\ %C(yellow)%ad%C(cyan)\\ [%an]%Cred%d\\\n\\ \\ %Creset%s\\\n" --decorate --date=short
+  ll = log --pretty=format:"%C(yellow)%h%Cred%d\\ %Creset%s%Cblue\\ [%cn]" --decorate --numstat
+  l = lg
+  tree = log --graph --oneline --all
+	a = add
+	ad = add
+	ap = add -p
+	b = branch
+	br = branch
+	bra = branch
+	bran = branch
+	branc = branch
+	ch = checkout
+	che = checkout
+	chec = checkout
+	check = checkout
+	co = commit
+	com = commit
+	comm = commit
+	commi = commit
+	ct = commit
+	cm = commit -m
+	cn = commit --no-verify
+	cmn = commit --no-verify -m
+	ca = commit --amend --no-edit
+	can = commit --amend --no-edit --no-verify
+	d = diff
+	di = diff
+	dif = diff
+	df = diff
+	dc = diff --cached
+	m = merge
+	me = merge
+	mer = merge
+	merg = merge
+	p = push
+	pu = push
+	pus = push
+	ps = push
+	pf = push --force
+	pn = push --no-verify
+	pfn = push --force --no-verify
+	pl = pull
+	pul = pull
+	s = status
+	st = status
+	sta = status
+	stat = status
+	statu = status
+	sh = show
+	sho = show
+	sth = stash
+	stas = stash
+	stsh = stash
+	stu = stash -u
+	stp = stash pop
+	sw = switch
+	swi = switch
+	swit = switch
+	switc = switch
+	rb = rebase
+	reb = rebase
+	reba = rebase
+	rebas = rebase
+	res = restore
+	rest = restore
+	resto = restore
+	restor = restore
+
+[push]
+	default = current
+	autoSetupRemote = true
+	followTags = true
+[pull]
+	rebase = true
+[rebase]
+  autostash = true
+[merge]
+  autostash = true
+[diff]
+	algorithm = histogram
+	colorMoved = plain
+	mnemonicPrefix = true
+	renames = true
+
+[credential]
+	helper = cache --timeout=86400
+
+[color]
+  branch = auto
+  diff = auto
+  status = auto
+[color "branch"]
+  current = yellow reverse
+  local = yellow
+  remote = green
+[color "diff"]
+  meta = yellow bold
+  frag = magenta bold
+  old = red bold
+  new = green bold
+[color "status"]
+  added = yellow
+  changed = green
+  untracked = cyan
+
+[rerere]
+	enabled = true
+	autoupdate = true
+[filter "lfs"]
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+
+[column]
+	ui = auto
+[branch]
+	sort = -committerdate
+[tag]
+	sort = version:refname
+[fetch]
+	prune = true
+	pruneTags = true
+	all = true
+[help]
+	autocorrect = prompt
